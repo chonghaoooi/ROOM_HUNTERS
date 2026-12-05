@@ -1,4 +1,10 @@
+<p align="center">
+  <img src="docs/readme/room-hunt-banner.png" alt="Room Hunt arcade banner with all ten animal racers" width="100%">
+</p>
+
 # 360° Room Hunt
+
+<img src="docs/readme/fox-profile.png" alt="Pixel-art fox mascot" width="88" align="right">
 
 A mobile-first scavenger hunt web app where players race to find everyday objects in their own room—no app install or sign-in required.
 
