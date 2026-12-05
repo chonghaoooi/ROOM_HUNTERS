@@ -1,0 +1,16 @@
+*
+!Dockerfile
+!package.json
+!pnpm-lock.yaml
+!pnpm-workspace.yaml
+!index.html
+!vite.config.ts
+!tsconfig*.json
+!src/
+!src/**
+!shared/
+!shared/**
+!server/
+!server/**
+!public/
+!public/**
