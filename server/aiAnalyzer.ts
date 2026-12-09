@@ -154,7 +154,7 @@ export async function analyzePanoramaWithGemini(
   }
 
   const model = process.env.GEMINI_MODEL?.trim() || 'gemini-4-hydrogen';
-  const client = new GoogleGenAI({ apiKey });
+  const client = new GoogleGenAI({ apiKey, apiVersion: 'v1beta' });
   const imageBase64 = imageBuffer.toString('base64');
 
   const interaction = await client.interactions.create({
